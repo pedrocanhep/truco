@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Truco do Pedrin</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-main">
+      <h1>TRUCO!!!</h1>
+      <p>É truco irmão, quer mais o que???</p>
+    </div>
+
+    <nav>
+      <button type="button" class="btn-comecar" id="btn-comecar">Começar essa budega</button>
+      <!-- <button type="button" class="btn-regras" id="btn-regras"
+        onclick="alert('Por enquanto sem as regras aqui!');">Regras do jogo</button> -->
+    </nav>
+  </header>
+
+  <main class="mesa" style="display: none;">
+    <div class="vira">
+      <div class="carta-front" id="carta-vira">
+        <span class="carta-carta"></span>
+        <span class="nipe-carta"></span>
+      </div>
+    </div>
+
+    <div class="placar">
+      <button type="button" class="btn-restart" id="restart">
+        Reiniciar
+      </button>
+      <p>Computador: <span id="placar-computador">0</span></p>
+      <p>Jogador: <span id="placar-jogador">0</span></p>
+
+      <span class="desc-truco" id="desc-truco" style="display: none;">TRUCO!!!</span>
+    </div>
+
+    <div class="mesa-game">
+      <div class="game-board">
+        <div class="jogadas-computador">
+          <div class="carta-front" id="carta-computador" style="opacity: 0;">
+            <span class="carta-carta"></span>
+            <span class="nipe-carta"></span>
+          </div>
+        </div>
+
+        <div class="jogadas-jogador">
+          <div class="carta-front" id="carta-jogador" style="opacity: 0;">
+            <span class="carta-carta"></span>
+            <span class="nipe-carta"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="jogador-deck">
+        <h2 class="title-suas-cartas">Suas cartas</h2>
+        <div id="cartas-jogador" class="cartas-jogador">
+          <button type="button" class="carta-front btn-carta-jogador" id="0">
+            <span class="carta-carta"></span>
+            <span class="nipe-carta"></span>
+          </button>
+
+          <button type="button" class="carta-front btn-carta-jogador" id="1">
+            <span class="carta-carta"></span>
+            <span class="nipe-carta"></span>
+          </button>
+
+          <button type="button" class="carta-front btn-carta-jogador" id="2">
+            <span class="carta-carta"></span>
+            <span class="nipe-carta"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="base-buttons-action">
+        <button type="button" class="btn-primary" id="truco">Truco!</button>
+        <button type="button" class="btn-primary btn-carta-virada" id="virarCarta">Carta virada</button>
+      </div>
+
+      <div class="container-vitorias-mao">
+        <p class="title-suas-cartas">Vitórias da mão</p>
+        <span id="vitoria-mao-1">[ ]</span>
+        <span id="vitoria-mao-2">[ ]</span>
+        <span id="vitoria-mao-3">[ ]</span>
+      </div>
+    </div>
+  </main>
+
+  <div class="resultado-final" id="resultado-final" style="display: none;">
+    <div class="modal-resultado-final">
+      <h2 class="desc-resultado-final">Jogador venceu!</h2>
+      <button type="button" class="btn-restart-endgame" id="restart-endgame">
+        Reiniciar
+      </button>
+    </div>
+  </div>
+
+  <div id="modal-aceite-truco" class="modal-aceite-truco" style="display: none;">
+    <div class="modal-body">
+      <h4>O computador está pedindo truco!</h4>
+      <button type="button" id="aceitarTruco" class="truco-aceitar decisao-truco">Aceitar</button>
+      <button type="button" id="recusarTruco" class="truco-recusar decisao-truco">Recusar</button>
+    </div>
+  </div>
+
+  <script src="js/cartas.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/functions.js"></script>
+</body>
+
+</html>
